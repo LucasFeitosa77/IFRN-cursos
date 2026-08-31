@@ -1,0 +1,121 @@
+.home {
+  background-color: #121316;
+  color: #e1e3e6;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  box-sizing: border-box;
+}
+
+.homeContent,
+.about,
+.status,
+.courses {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  border-bottom: 1px solid #232529;
+  text-align: center;
+}
+
+.courses {
+  border-bottom: none;
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #a0a5b1;
+  margin-top: 0;
+  line-height: 1.5;
+}
+
+.aboutTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+}
+
+.aboutText p {
+  color: #a0a5b1;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.statusItems {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.statusItems img {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  border: 1px solid #2a2d34;
+}
+
+.statusP {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.statusP p {
+  color: #a0a5b1;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.coursesTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+}
+
+.coursesGrid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  background-color: #1a1c21;
+  border: 1px solid #2a2d34;
+  transition: all 0.2s ease-in-out;
+}
+
+.link:hover {
+  background-color: #242730;
+  border-color: #3b82f6;
+  color: #3b82f6;
+  transform: translateY(-2px);
+}
