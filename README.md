@@ -27,6 +27,7 @@ Confira abaixo algumas capturas de tela demonstrando a interface e a navegação
 
 ![Curso de Apicultura](./src/img/pagina-apicultura.png)
 *Página do curso Técnico em Apicultura*
+
 ---
 
 ## 📦 Como Rodar o Projeto
