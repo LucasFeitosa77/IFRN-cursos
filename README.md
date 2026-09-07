@@ -12,6 +12,23 @@ Projeto desenvolvido como atividade prática para a disciplina de programação 
 
 ---
 
+## 📸 Galeria de Fotos
+
+Confira abaixo algumas capturas de tela demonstrando a interface e a navegação entre as páginas do projeto:
+
+![Página Inicial](./src/img/pagina-inicial.png)
+*Página inicial com apresentação do Campus Pau dos Ferros*
+
+![Curso de Informática](./src/img/pagina-informatica.png)
+*Página do curso Técnico em Informática*
+
+![Curso de Alimentos](./src/img/pagina-alimentos.png)
+*Página do curso Técnico em Alimentos*
+
+![Curso de Apicultura](./src/img/pagina-apicultura.png)
+*Página do curso Técnico em Apicultura*
+---
+
 ## 📦 Como Rodar o Projeto
 
 Siga os passos abaixo para executar o projeto em sua máquina local:
@@ -36,6 +53,8 @@ Após a instalação das dependências, rode o comando:
 npm run dev
 ```
 Acesse o endereço exibido no terminal (geralmente http://localhost:5173 ou http://localhost:3000) no seu navegador.
+
+---
 
 ## 📂 Estrutura das páginas
 
